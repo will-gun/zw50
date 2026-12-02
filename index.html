@@ -3,106 +3,65 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>選股策略名稱：ZW50</title>
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1921376099483649" crossorigin="anonymous"></script>
+  <meta name="description" content="以台股上市公司市值權重估算大盤與主要 ETF 的本益比、股價淨值比。">
+  <title>台股大盤與 ETF 估值</title>
   <style>
-    :root { color-scheme: light; font-family: system-ui, -apple-system, sans-serif; }
-    body { margin: 0; background: #f4f6f8; color: #17212b; }
-    main { max-width: 760px; margin: 0 auto; padding: 40px 20px; }
-    h1 { margin: 0 0 20px; font-size: 1.8rem; }
-    .strategy-intro { margin: 0 0 10px; line-height: 1.7; }
-    .strategy-factors { margin: 0 0 10px; padding-left: 24px; line-height: 1.7; }
-    .strategy-update { margin: 0 0 20px; line-height: 1.7; }
-    .data-updated { margin: -10px 0 20px; color: #61707d; font-size: 0.9rem; }
-    table { width: 100%; border-collapse: collapse; background: #fff; box-shadow: 0 8px 24px #17212b14; }
-    th, td { padding: 11px 14px; border-bottom: 1px solid #e4e9ee; text-align: left; }
-    th { background: #17324d; color: #fff; font-weight: 600; }
-    tbody tr:last-child td { border-bottom: 0; }
-    tbody tr:hover { background: #edf5f7; }
-    th:first-child, td:first-child { width: 90px; text-align: center; }
-    th:nth-child(2), td:nth-child(2) { width: 180px; font-variant-numeric: tabular-nums; }
-    footer { max-width: 760px; margin: 0 auto; padding: 0 20px 24px; color: #61707d; text-align: center; font-size: 0.9rem; }
-    footer p { margin: 0; }
-    footer a { color: #17324d; }
+    :root { color-scheme: light; font-family: system-ui, -apple-system, "Noto Sans TC", sans-serif; color: #17212b; background: #f3f6fa; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 1000px; margin: 0 auto; padding: 36px 20px 48px; }
+    h1 { margin: 0 0 12px; font-size: clamp(1.7rem, 4vw, 2.3rem); }
+    h2 { margin: 30px 0 12px; font-size: 1.25rem; }
+    .intro, .method, .updated { line-height: 1.75; }
+    .updated { color: #61707d; font-size: .92rem; }
+    .panel { overflow-x: auto; border-radius: 12px; background: #fff; box-shadow: 0 8px 26px #17212b12; }
+    table { width: 100%; border-collapse: collapse; min-width: 660px; }
+    th, td { padding: 14px 16px; border-bottom: 1px solid #e6ebf0; text-align: left; vertical-align: middle; }
+    thead th { background: #17324d; color: white; font-weight: 650; }
+    tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
+    tbody th { font-weight: 650; }
+    td { font-variant-numeric: tabular-nums; }
+    a { color: #1769aa; }
+    .note { color: #61707d; font-size: .9rem; line-height: 1.75; }
+    footer { padding: 18px 20px 28px; color: #61707d; text-align: center; font-size: .88rem; }
+    @media (max-width: 600px) { main { padding: 26px 14px 36px; } th, td { padding: 12px; } }
   </style>
 </head>
 <body>
   <main>
-    <h1>選股策略名稱：ZW50</h1>
-    <p class="strategy-intro">ZW50 以個股近十年的價格表現為篩選依據，綜合評估以下三項因子：</p>
-    <ul class="strategy-factors">
-      <li>十年期間的回檔幅度</li>
-      <li>十年期間的漲跌波動程度</li>
-      <li>十年期間的累積漲幅</li>
-    </ul>
-    <p class="strategy-update">以下為依據上述因子篩選出的 50 檔候選股票，名單每日更新。</p>
-    <p class="data-updated">資料更新時間：2026年10月13日 23:43（台灣時間）</p>
-    <ins class="adsbygoogle"
-            style="display:block; text-align:center;"
-            data-ad-layout="in-article"
-            data-ad-format="fluid"
-            data-ad-client="ca-pub-1921376099483649"
-            data-ad-slot="2393790626"
-            ></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-    <table>
-      <thead><tr><th>index</th><th>數字code</th><th>中文名稱</th></tr></thead>
-      <tbody>
-        <tr><td>1</td><td>5434</td><td>崇越</td></tr>
-        <tr><td>2</td><td>2535</td><td>達欣工</td></tr>
-        <tr><td>3</td><td>1713</td><td>國化</td></tr>
-        <tr><td>4</td><td>2850</td><td>新產</td></tr>
-        <tr><td>5</td><td>2480</td><td>敦陽科</td></tr>
-        <tr><td>6</td><td>2890</td><td>永豐金</td></tr>
-        <tr><td>7</td><td>3416</td><td>融程電</td></tr>
-        <tr><td>8</td><td>2423</td><td>固緯</td></tr>
-        <tr><td>9</td><td>2881</td><td>富邦金</td></tr>
-        <tr><td>10</td><td>2852</td><td>第一保</td></tr>
-        <tr><td>11</td><td>2885</td><td>元大金</td></tr>
-        <tr><td>12</td><td>2546</td><td>根基</td></tr>
-        <tr><td>13</td><td>2812</td><td>台中銀</td></tr>
-        <tr><td>14</td><td>2891</td><td>中信金</td></tr>
-        <tr><td>15</td><td>1712</td><td>興農</td></tr>
-        <tr><td>16</td><td>3033</td><td>威健</td></tr>
-        <tr><td>17</td><td>6177</td><td>達麗</td></tr>
-        <tr><td>18</td><td>9939</td><td>宏全</td></tr>
-        <tr><td>19</td><td>2832</td><td>台產</td></tr>
-        <tr><td>20</td><td>2493</td><td>揚博</td></tr>
-        <tr><td>21</td><td>3702</td><td>大聯大</td></tr>
-        <tr><td>22</td><td>2838</td><td>聯邦銀</td></tr>
-        <tr><td>23</td><td>6183</td><td>關貿</td></tr>
-        <tr><td>24</td><td>3090</td><td>日電貿</td></tr>
-        <tr><td>25</td><td>1504</td><td>東元</td></tr>
-        <tr><td>26</td><td>2301</td><td>光寶科</td></tr>
-        <tr><td>27</td><td>3028</td><td>增你強</td></tr>
-        <tr><td>28</td><td>2414</td><td>精技</td></tr>
-        <tr><td>29</td><td>6005</td><td>群益證</td></tr>
-        <tr><td>30</td><td>4104</td><td>佳醫</td></tr>
-        <tr><td>31</td><td>2539</td><td>櫻花建</td></tr>
-        <tr><td>32</td><td>1215</td><td>卜蜂</td></tr>
-        <tr><td>33</td><td>6189</td><td>豐藝</td></tr>
-        <tr><td>34</td><td>3010</td><td>華立</td></tr>
-        <tr><td>35</td><td>2347</td><td>聯強</td></tr>
-        <tr><td>36</td><td>2357</td><td>華碩</td></tr>
-        <tr><td>37</td><td>3528</td><td>安馳</td></tr>
-        <tr><td>38</td><td>6257</td><td>矽格</td></tr>
-        <tr><td>39</td><td>9927</td><td>泰銘</td></tr>
-        <tr><td>40</td><td>2317</td><td>鴻海</td></tr>
-        <tr><td>41</td><td>3029</td><td>零壹</td></tr>
-        <tr><td>42</td><td>1423</td><td>利華</td></tr>
-        <tr><td>43</td><td>2883</td><td>凱基金</td></tr>
-        <tr><td>44</td><td>1773</td><td>勝一</td></tr>
-        <tr><td>45</td><td>2488</td><td>漢平</td></tr>
-        <tr><td>46</td><td>2471</td><td>資通</td></tr>
-        <tr><td>47</td><td>9911</td><td>櫻花</td></tr>
-        <tr><td>48</td><td>3533</td><td>嘉澤</td></tr>
-        <tr><td>49</td><td>6691</td><td>洋基工程</td></tr>
-        <tr><td>50</td><td>8112</td><td>至上</td></tr>
-      </tbody>
-    </table>
+    <h1>台股大盤與 ETF 估值</h1>
+    <p class="intro">使用 TWSE 公開個股本益比、股價淨值比、收盤價及已發行股數，依上市公司市值加權估算台股大盤；ETF 則依基金持股比重加權估算。</p>
+    <p class="updated">TWSE 資料日期：2026-12-01｜網頁產生時間：2026-12-03 01:13（台灣時間）</p>
+
+    <h2>台股大盤</h2>
+    <div class="panel">
+      <table>
+        <thead><tr><th scope="col">範圍</th><th scope="col">本益比</th><th scope="col">股價淨值比</th><th scope="col">有效資料權重</th></tr></thead>
+        <tbody>
+        <tr><th scope="row">台股加權估值</th><td>19.70 倍</td><td>3.43 倍</td><td>本益比 98.9%<br>股價淨值比 100.0%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>主要台股 ETF</h2>
+    <div class="panel">
+      <table>
+        <thead><tr><th scope="col">ETF</th><th scope="col">本益比</th><th scope="col">股價淨值比</th><th scope="col">資料涵蓋率</th></tr></thead>
+        <tbody>
+        <tr><th scope="row"><a href="https://www.moneydj.com/ETF/X/Basic/Basic0007B.xdjhtm?etfid=0050.TW" target="_blank" rel="noopener">0050 元大台灣50</a></th><td>22.18 倍</td><td>5.20 倍</td><td>持股 99.8%（2026/12/02）<br>本益比 99.8% / 淨值比 99.8%</td></tr>
+        <tr><th scope="row"><a href="https://www.moneydj.com/ETF/X/Basic/Basic0007B.xdjhtm?etfid=0056.TW" target="_blank" rel="noopener">0056 元大高股息</a></th><td>13.18 倍</td><td>2.00 倍</td><td>持股 99.0%（2026/12/02）<br>本益比 99.0% / 淨值比 99.0%</td></tr>
+        <tr><th scope="row"><a href="https://www.moneydj.com/ETF/X/Basic/Basic0007B.xdjhtm?etfid=00713.TW" target="_blank" rel="noopener">00713 元大台灣高息低波</a></th><td>14.81 倍</td><td>2.04 倍</td><td>持股 97.9%（2026/12/02）<br>本益比 97.9% / 淨值比 97.9%</td></tr>
+        <tr><th scope="row"><a href="https://www.moneydj.com/ETF/X/Basic/Basic0007B.xdjhtm?etfid=00940.TW" target="_blank" rel="noopener">00940 元大台灣價值高息</a></th><td>11.80 倍</td><td>1.87 倍</td><td>持股 97.0%（2026/12/02）<br>本益比 87.2% / 淨值比 87.2%</td></tr>
+        <tr><th scope="row"><a href="https://www.moneydj.com/ETF/X/Basic/Basic0007B.xdjhtm?etfid=00878.TW" target="_blank" rel="noopener">00878 國泰永續高股息</a></th><td>15.94 倍</td><td>2.43 倍</td><td>持股 97.8%（2026/12/02）<br>本益比 93.2% / 淨值比 93.2%</td></tr>
+        <tr><th scope="row"><a href="https://www.moneydj.com/ETF/X/Basic/Basic0007B.xdjhtm?etfid=00919.TW" target="_blank" rel="noopener">00919 群益台灣精選高息</a></th><td>11.60 倍</td><td>1.55 倍</td><td>持股 99.7%（2026/12/02）<br>本益比 97.3% / 淨值比 97.3%</td></tr>
+        <tr><th scope="row"><a href="https://www.moneydj.com/ETF/X/Basic/Basic0007B.xdjhtm?etfid=00929.TW" target="_blank" rel="noopener">00929 復華台灣科技優息</a></th><td>13.23 倍</td><td>2.22 倍</td><td>持股 96.7%（2026/12/02）<br>本益比 81.5% / 淨值比 81.5%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="method"><strong>估算方式：</strong>以組合總市值除以各成分股「市值 ÷ 個股比率」的總和；ETF 則以基金持股比重作為權重。台股以 TWSE 上市個股市值估算，未納入上櫃股票；ETF 持股採 MoneyDJ 公開的全部持股資料。</p>
+    <p class="note"><strong>請留意：</strong>個股本益比或股價淨值比無正值資料時不納入該項計算；ETF 頁面持股可能僅回傳部分成分股，故同時顯示持股資料涵蓋率及有效估值權重，涵蓋率不足時估算值僅代表已取得的持股。資料僅供參考，非投資建議。</p>
   </main>
-  <footer>
-    <p>© 2026 痞客兔. All rights reserved. | <a href="/privacy.html" target="_blank">隱私權政策 Privacy Policy</a></p>
-  </footer>
+  <footer>資料來源：<a href="https://openapi.twse.com.tw/" target="_blank" rel="noopener">臺灣證券交易所 OpenAPI</a>、<a href="https://www.moneydj.com/ETF/" target="_blank" rel="noopener">MoneyDJ ETF 資料</a></footer>
 </body>
 </html>
